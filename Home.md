@@ -10,15 +10,6 @@ This Project is Built with ...
 <img width="742" alt="airbnbschemas" src="https://user-images.githubusercontent.com/96459347/201441859-cf62b62a-070c-4694-a93b-dee8a3c3bac1.png">
 ***
 
-
-**# FEATURES**
-* Home Page with Spots
-* Log In Modal
-* Sign Up Modal
-* Get Details of Spot
-***
-
-
 # **API ROUTES**
 
 ## USER AUTHENTICATION/AUTHORIZATION
@@ -1489,6 +1480,15 @@ Return spots filtered by query parameters.
       }
     }
     ```
+
+
+# **FEATURES**
+* Home Page with Spots
+* Log In Modal
+* Sign Up Modal
+* Get Details of Spot
+***
+
 
 **# Redux state shape** 
 store = {

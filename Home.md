@@ -1,15 +1,6 @@
 This Project is Built with
-React
+![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f72656163742d2532333230323332612e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d7265616374266c6f676f436f6c6f723d253233363144414642](https://user-images.githubusercontent.com/96459347/201442726-c51ad083-05db-495e-8e90-4d1b19ed6140.svg)
 
-Express.js
-
-Postgres
-
-NodeJS
-
-Redux
-
-Sequelize
 
 
 # **API ROUTES**
@@ -1484,8 +1475,74 @@ Return spots filtered by query parameters.
     ```
 
 **# DATABASE SCHEMA** image with relationships.
+<img width="742" alt="airbnbschemas" src="https://user-images.githubusercontent.com/96459347/201441859-cf62b62a-070c-4694-a93b-dee8a3c3bac1.png">
 
 **# FEATURES **
---Include descriptions and some details. This does not need to be as detailed as user stories
+* Home Page with Spots
+* Log In Modal
+* Sign Up Modal
+* Get Details of Spot
+
 **# Redux state shape** 
---(this entry is for your development benefit in Mod 5. For security reasons it should be removed after you graduate).
+store = {
+  session: {},
+  spots: {
+    // Notice there are two slices of state within spots. This is to handle your two different routes for getting a spot.
+    allSpots: {
+      [spotId]: {
+        spotData,
+      },
+      order: [spotId],
+    },
+    singleSpot: {
+      spotData,
+      SpotImages: [imagesData],
+      Owner: {
+        ownerData,
+      },
+    },
+  },
+  // Again the idea here is two have separate slices for the different data responses you receive from your routes.
+  reviews: {
+    // When on a single spot, use the spot slice.
+    spot: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
+        ReviewImages: [imagesData],
+      },
+    },
+    // When on the user's reviews, use the user slice.
+    user: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
+        Spot: {
+          spotData,
+        },
+        ReviewImages: [imagesData],
+      },
+    },
+  },
+  bookings: {
+    user: {
+      [bookingId]: {
+        bookingData,
+        Spot: {
+          spotData,
+        },
+      },
+      optionalOrderedList: [],
+    },
+    spot: {
+      [bookingId]: {
+        bookingData,
+      },
+      optionalOrderedList: [],
+    },
+  },
+};

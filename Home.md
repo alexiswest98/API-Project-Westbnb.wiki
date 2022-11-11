@@ -1,5 +1,3 @@
-React
-
 
 # **API ROUTES**
 ## API Documentation

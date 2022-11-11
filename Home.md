@@ -1,3 +1,16 @@
+This Project is Built with
+React
+
+Express.js
+
+Postgres
+
+NodeJS
+
+Redux
+
+Sequelize
+
 
 # **API ROUTES**
 

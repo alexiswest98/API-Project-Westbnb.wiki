@@ -6,6 +6,17 @@ This Project is Built with ...
 ![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f53657175656c697a652d3532423045373f7374796c653d666f722d7468652d6261646765266c6f676f3d53657175656c697a65266c6f676f436f6c6f723d7768697465](https://user-images.githubusercontent.com/96459347/201442780-5a97bb2d-b933-40bf-b468-23cf56bfd35a.svg)
 ![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6e6f64652e6a732d3644413535463f7374796c653d666f722d7468652d6261646765266c6f676f3d6e6f64652e6a73266c6f676f436f6c6f723d7768697465](https://user-images.githubusercontent.com/96459347/201442793-c187dcd2-f691-4447-8f0c-275e4c4b9dd9.svg)
 
+# **DATABASE SCHEMA**
+<img width="742" alt="airbnbschemas" src="https://user-images.githubusercontent.com/96459347/201441859-cf62b62a-070c-4694-a93b-dee8a3c3bac1.png">
+***
+
+
+**# FEATURES**
+* Home Page with Spots
+* Log In Modal
+* Sign Up Modal
+* Get Details of Spot
+***
 
 
 # **API ROUTES**
@@ -1478,15 +1489,6 @@ Return spots filtered by query parameters.
       }
     }
     ```
-
-**# DATABASE SCHEMA** image with relationships.
-<img width="742" alt="airbnbschemas" src="https://user-images.githubusercontent.com/96459347/201441859-cf62b62a-070c-4694-a93b-dee8a3c3bac1.png">
-
-**# FEATURES **
-* Home Page with Spots
-* Log In Modal
-* Sign Up Modal
-* Get Details of Spot
 
 **# Redux state shape** 
 store = {

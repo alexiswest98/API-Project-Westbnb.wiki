@@ -1,6 +1,5 @@
 
 # **API ROUTES**
-## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
 
